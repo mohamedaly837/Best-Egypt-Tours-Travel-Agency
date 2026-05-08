@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://best-egypt-tours-travel-agency.onrender.com/sitemap.xml
